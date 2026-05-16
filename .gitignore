@@ -1,0 +1,24 @@
+# ── Frontend ──────────────────────────────────────────────────────────────────
+front-end/node_modules/
+front-end/dist/
+
+# ── Backend ───────────────────────────────────────────────────────────────────
+back-end/target/
+back-end/*.iml
+back-end/uploads/
+
+# !! NEVER commit real credentials !!
+back-end/src/main/resources/application-local.properties
+back-end/src/main/resources/application-prod.properties
+
+# ── Uploads ───────────────────────────────────────────────────────────────────
+uploads/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
